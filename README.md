@@ -21,7 +21,7 @@ I build autonomous UAV tooling, embedded computer-vision controllers, microcontr
 | [`gt7220s2-bench`](https://github.com/Azmen1/gt7220s2-bench) | Real-time Linux PC bench monitor paired with a native Android 4.0.4 launcher and offline media hub for repurposing legacy tablets. | Java, Python, PipeWire | MIT |
 | [`ReTurn`](https://github.com/Azmen1/ReTurn) | Turn-based pixel-art medieval roguelike with 20 enemy waves, bosses, shop progression, and automated unit/UI integration tests. | Python, Pyxel, Pillow | MIT |
 | [`Codigo-PID`](https://github.com/Azmen1/Codigo-PID) | Closed-loop DC motor speed PID controller for Arduino with hybrid M/T encoder timing, anti-windup, derivative filtering, and live Serial setpoint. | C++, Arduino | MIT |
-| [`FBOTDrones/drones_hub`](https://github.com/FBOTDrones/drones_hub) | Team web hub for FBOT Drones (FURG) with drone specs, 3D layout planner, and GitHub Issues backlog integration. | JavaScript, FastAPI, Three.js | — |
+| [`FBOTDrones/drones_hub`](https://github.com/FBOTDrones/drones_hub) | Team web hub for FBOT Drones (FURG) with drone specs, 3D layout planner, and GitHub Issues backlog integration ([live app](https://drones-hub.vercel.app)). | JavaScript, FastAPI, Three.js | — |
 
 ## Core Stack
 
@@ -30,3 +30,8 @@ I build autonomous UAV tooling, embedded computer-vision controllers, microcontr
 - **Vision & Scientific:** OpenCV, NumPy, Pillow
 - **Hardware & Embedded:** Arduino, Jetson Nano, KiCad, PipeWire
 - **Tooling:** Linux, Git, GitHub Actions
+
+## Contact
+
+- **LinkedIn:** [linkedin.com/in/luis-pitter-tavares-miranda](https://www.linkedin.com/in/luis-pitter-tavares-miranda-96314015b/)
+- **Email:** [luispitterm@gmail.com](mailto:luispitterm@gmail.com)
